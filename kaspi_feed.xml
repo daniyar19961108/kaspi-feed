@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<kaspi_catalog date="2026-12-03 16:31" xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="kaspiShopping http://kaspi.kz/kaspishopping.xsd">
+<kaspi_catalog date="2026-12-03 17:01" xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="kaspiShopping http://kaspi.kz/kaspishopping.xsd">
   <company>BSKZ</company>
   <merchantid>30482122</merchantid>
   <offers>
@@ -169,7 +169,7 @@
       <model>Портативный внешний аккумулятор Baseus EnerFill FC51 30000mAh 22.5W Moon White (E0028101)</model>
       <brand>Baseus</brand>
       <availabilities>
-        <availability available="yes" storeId="PP10" stockCount="18"/>
+        <availability available="yes" storeId="PP10" stockCount="33"/>
         <availability available="no" storeId="PP7"/>
       </availabilities>
       <price>25990</price>
@@ -430,7 +430,7 @@
       <model>Адаптер питания Baseus EnerFill FE11 2C+U 100W Black (P10182102123-00)</model>
       <brand>Baseus</brand>
       <availabilities>
-        <availability available="yes" storeId="PP10" stockCount="37"/>
+        <availability available="yes" storeId="PP10" stockCount="32"/>
         <availability available="no" storeId="PP7"/>
       </availabilities>
       <price>19990</price>
@@ -745,7 +745,7 @@
       <model>Интерфейсный кабель Baseus Silky Type-C to Type-C 100W 1m White(P10377704213-00)</model>
       <brand>Baseus</brand>
       <availabilities>
-        <availability available="yes" storeId="PP10" stockCount="7"/>
+        <availability available="no" storeId="PP10"/>
         <availability available="no" storeId="PP7"/>
       </availabilities>
       <price>3990</price>
@@ -889,7 +889,7 @@
       <model>Наушники Baseus Bass BH1 NC White (A0203702)</model>
       <brand>Baseus</brand>
       <availabilities>
-        <availability available="yes" storeId="PP10" stockCount="15"/>
+        <availability available="yes" storeId="PP10" stockCount="13"/>
         <availability available="no" storeId="PP7"/>
       </availabilities>
       <price>24990</price>
@@ -934,7 +934,7 @@
       <model>Наушники Baseus BP1 NC White (A0010705)</model>
       <brand>Baseus</brand>
       <availabilities>
-        <availability available="yes" storeId="PP10" stockCount="69"/>
+        <availability available="yes" storeId="PP10" stockCount="64"/>
         <availability available="no" storeId="PP7"/>
       </availabilities>
       <price>11990</price>
@@ -970,7 +970,7 @@
       <model>Док-станция Baseus UltraJoy Series 7-Port HUB Docking Station Space Grey</model>
       <brand>Baseus</brand>
       <availabilities>
-        <availability available="yes" storeId="PP10" stockCount="50"/>
+        <availability available="yes" storeId="PP10" stockCount="45"/>
         <availability available="yes" storeId="PP7" stockCount="1"/>
       </availabilities>
       <price>19990</price>
@@ -1015,7 +1015,7 @@
       <model>Автомобильный компрессор Baseus Super Mini Black (CRCQ000001)</model>
       <brand>Baseus</brand>
       <availabilities>
-        <availability available="yes" storeId="PP10" stockCount="29"/>
+        <availability available="yes" storeId="PP10" stockCount="19"/>
         <availability available="yes" storeId="PP7" stockCount="1"/>
       </availabilities>
       <price>14990</price>
