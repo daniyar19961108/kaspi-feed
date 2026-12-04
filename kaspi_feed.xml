@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<kaspi_catalog date="2026-12-04 13:01" xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="kaspiShopping http://kaspi.kz/kaspishopping.xsd">
+<kaspi_catalog date="2026-12-04 13:30" xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="kaspiShopping http://kaspi.kz/kaspishopping.xsd">
   <company>BSKZ</company>
   <merchantid>30482122</merchantid>
   <offers>
@@ -422,7 +422,7 @@
       <brand>Baseus</brand>
       <availabilities>
         <availability available="no" storeId="PP10"/>
-        <availability available="no" storeId="PP7"/>
+        <availability available="yes" storeId="PP7" stockCount="1"/>
       </availabilities>
       <price>25990</price>
     </offer>
@@ -593,7 +593,7 @@
       <brand>Baseus</brand>
       <availabilities>
         <availability available="yes" storeId="PP10" stockCount="1"/>
-        <availability available="no" storeId="PP7"/>
+        <availability available="yes" storeId="PP7" stockCount="1"/>
       </availabilities>
       <price>6490</price>
     </offer>
@@ -637,7 +637,7 @@
       <model>Адаптер питания Baseus PicoGo GaN 1C 45W Black (P10176800123-00)</model>
       <brand>Baseus</brand>
       <availabilities>
-        <availability available="yes" storeId="PP10" stockCount="51"/>
+        <availability available="yes" storeId="PP10" stockCount="50"/>
         <availability available="no" storeId="PP7"/>
       </availabilities>
       <price>9990</price>
@@ -656,7 +656,7 @@
       <brand>Baseus</brand>
       <availabilities>
         <availability available="no" storeId="PP10"/>
-        <availability available="no" storeId="PP7"/>
+        <availability available="yes" storeId="PP7" stockCount="1"/>
       </availabilities>
       <price>3990</price>
     </offer>
@@ -665,7 +665,7 @@
       <brand>Baseus</brand>
       <availabilities>
         <availability available="yes" storeId="PP10" stockCount="1"/>
-        <availability available="no" storeId="PP7"/>
+        <availability available="yes" storeId="PP7" stockCount="1"/>
       </availabilities>
       <price>4990</price>
     </offer>
@@ -773,7 +773,7 @@
       <brand>Baseus</brand>
       <availabilities>
         <availability available="no" storeId="PP10"/>
-        <availability available="no" storeId="PP7"/>
+        <availability available="yes" storeId="PP7" stockCount="2"/>
       </availabilities>
       <price>3990</price>
     </offer>
@@ -863,7 +863,7 @@
       <brand>Baseus</brand>
       <availabilities>
         <availability available="yes" storeId="PP10" stockCount="8"/>
-        <availability available="no" storeId="PP7"/>
+        <availability available="yes" storeId="PP7" stockCount="1"/>
       </availabilities>
       <price>14990</price>
     </offer>
@@ -917,7 +917,7 @@
       <brand>Baseus</brand>
       <availabilities>
         <availability available="no" storeId="PP10"/>
-        <availability available="no" storeId="PP7"/>
+        <availability available="yes" storeId="PP7" stockCount="1"/>
       </availabilities>
       <price>7990</price>
     </offer>
@@ -925,7 +925,7 @@
       <model>Наушники Baseus Bowie MC2 Air Open-Ear True Earbuds Cosmic Black</model>
       <brand>Baseus</brand>
       <availabilities>
-        <availability available="yes" storeId="PP10" stockCount="75"/>
+        <availability available="yes" storeId="PP10" stockCount="5"/>
         <availability available="no" storeId="PP7"/>
       </availabilities>
       <price>19990</price>
@@ -953,7 +953,7 @@
       <brand>Baseus</brand>
       <availabilities>
         <availability available="no" storeId="PP10"/>
-        <availability available="no" storeId="PP7"/>
+        <availability available="yes" storeId="PP7" stockCount="1"/>
       </availabilities>
       <price>52990</price>
     </offer>
@@ -971,7 +971,7 @@
       <brand>Baseus</brand>
       <availabilities>
         <availability available="yes" storeId="PP10" stockCount="45"/>
-        <availability available="no" storeId="PP7"/>
+        <availability available="yes" storeId="PP7" stockCount="1"/>
       </availabilities>
       <price>19990</price>
     </offer>
@@ -1016,7 +1016,7 @@
       <brand>Baseus</brand>
       <availabilities>
         <availability available="yes" storeId="PP10" stockCount="19"/>
-        <availability available="no" storeId="PP7"/>
+        <availability available="yes" storeId="PP7" stockCount="1"/>
       </availabilities>
       <price>14990</price>
     </offer>
@@ -1043,7 +1043,7 @@
       <brand>Baseus</brand>
       <availabilities>
         <availability available="yes" storeId="PP10" stockCount="7"/>
-        <availability available="no" storeId="PP7"/>
+        <availability available="yes" storeId="PP7" stockCount="1"/>
       </availabilities>
       <price>34990</price>
     </offer>
@@ -1088,7 +1088,7 @@
       <brand>Baseus</brand>
       <availabilities>
         <availability available="no" storeId="PP10"/>
-        <availability available="no" storeId="PP7"/>
+        <availability available="yes" storeId="PP7" stockCount="1"/>
       </availabilities>
       <price>89</price>
     </offer>
