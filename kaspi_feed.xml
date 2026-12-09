@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<kaspi_catalog date="2026-12-09 14:05" xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="kaspiShopping http://kaspi.kz/kaspishopping.xsd">
+<kaspi_catalog date="2026-12-09 14:33" xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="kaspiShopping http://kaspi.kz/kaspishopping.xsd">
   <company>BSKZ</company>
   <merchantid>30482122</merchantid>
   <offers>
@@ -7,7 +7,7 @@
       <model>Портативный внешний аккумулятор Baseus EnerCore CR11 20000mAh 67W Black (E0027H00)</model>
       <brand>Baseus</brand>
       <availabilities>
-        <availability available="yes" storeId="PP10" stockCount="44"/>
+        <availability available="yes" storeId="PP10" stockCount="43"/>
         <availability available="no" storeId="PP7"/>
       </availabilities>
       <price>31990</price>
@@ -880,7 +880,7 @@
       <model>Наушники Baseus Bass BH1 NC Black (A0203703)</model>
       <brand>Baseus</brand>
       <availabilities>
-        <availability available="yes" storeId="PP10" stockCount="7"/>
+        <availability available="yes" storeId="PP10" stockCount="6"/>
         <availability available="no" storeId="PP7"/>
       </availabilities>
       <price>24990</price>
@@ -889,7 +889,7 @@
       <model>Наушники Baseus Bass BH1 NC White (A0203702)</model>
       <brand>Baseus</brand>
       <availabilities>
-        <availability available="yes" storeId="PP10" stockCount="14"/>
+        <availability available="yes" storeId="PP10" stockCount="13"/>
         <availability available="no" storeId="PP7"/>
       </availabilities>
       <price>24990</price>
@@ -970,7 +970,7 @@
       <model>Док-станция Baseus UltraJoy Series 7-Port HUB Docking Station Space Grey</model>
       <brand>Baseus</brand>
       <availabilities>
-        <availability available="yes" storeId="PP10" stockCount="44"/>
+        <availability available="yes" storeId="PP10" stockCount="43"/>
         <availability available="yes" storeId="PP7" stockCount="1"/>
       </availabilities>
       <price>19990</price>
