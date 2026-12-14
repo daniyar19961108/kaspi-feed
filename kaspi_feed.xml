@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<kaspi_catalog date="2026-12-14 12:01" xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="kaspiShopping http://kaspi.kz/kaspishopping.xsd">
+<kaspi_catalog date="2026-12-14 12:31" xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="kaspiShopping http://kaspi.kz/kaspishopping.xsd">
   <company>BSKZ</company>
   <merchantid>30482122</merchantid>
   <offers>
@@ -484,7 +484,7 @@
       <model>Адаптер питания Baseus EnerFill FH21 Desktop Charging Station 4C+2U 120W EU Moon White</model>
       <brand>Baseus</brand>
       <availabilities>
-        <availability available="yes" storeId="PP10" stockCount="33"/>
+        <availability available="yes" storeId="PP10" stockCount="32"/>
         <availability available="no" storeId="PP7"/>
       </availabilities>
       <price>22990</price>
@@ -1088,9 +1088,369 @@
       <brand>Baseus</brand>
       <availabilities>
         <availability available="no" storeId="PP10"/>
-        <availability available="no" storeId="PP7"/>
+        <availability available="yes" storeId="PP7" stockCount="1"/>
       </availabilities>
       <price>10</price>
+    </offer>
+    <offer sku="BS97158">
+      <model>Интерфейсный кабель Baseus FrostCore USB-C to USB-C 60W 1.2m Moon White (E0430100)</model>
+      <brand>Baseus</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP10" stockCount="194"/>
+        <availability available="no" storeId="PP7"/>
+      </availabilities>
+      <price>4990</price>
+    </offer>
+    <offer sku="BS97159">
+      <model>Интерфейсный кабель Baseus FrostCore USB-C to USB-C 60W 1.2m Cluster Black (E0430101)</model>
+      <brand>Baseus</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP10" stockCount="194"/>
+        <availability available="no" storeId="PP7"/>
+      </availabilities>
+      <price>4990</price>
+    </offer>
+    <offer sku="BS97367">
+      <model>Автомобильное зарядное устройство Baseus PrimeTrip VP2 C+C 60W Cosmic Black (C0207300)</model>
+      <brand>Baseus</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP10" stockCount="180"/>
+        <availability available="no" storeId="PP7"/>
+      </availabilities>
+      <price>5990</price>
+    </offer>
+    <offer sku="BS97368">
+      <model>Автомобильное зарядное устройство Baseus PrimeTrip VP2 A+C 60W Cosmic Black (C0207400)</model>
+      <brand>Baseus</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP10" stockCount="180"/>
+        <availability available="no" storeId="PP7"/>
+      </availabilities>
+      <price>5990</price>
+    </offer>
+    <offer sku="BS97280">
+      <model>Наушники Baseus Bass BS2 Lite TWS Moon White (A0010A03)</model>
+      <brand>Baseus</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP10" stockCount="110"/>
+        <availability available="no" storeId="PP7"/>
+      </availabilities>
+      <price>8990</price>
+    </offer>
+    <offer sku="BS97155">
+      <model>Интерфейсный кабель Baseus FrostCore USB-C to USB-C 100W 2m Moon White E0429802</model>
+      <brand>Baseus</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP10" stockCount="90"/>
+        <availability available="no" storeId="PP7"/>
+      </availabilities>
+      <price>8990</price>
+    </offer>
+    <offer sku="BS97156">
+      <model>Интерфейсный кабель Baseus FrostCore USB-C to USB-C 100W 2m Cluster Black E0429803</model>
+      <brand>Baseus</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP10" stockCount="90"/>
+        <availability available="no" storeId="PP7"/>
+      </availabilities>
+      <price>8990</price>
+    </offer>
+    <offer sku="BS97169">
+      <model>Интерфейсный кабель Baseus Tungsten Gold Air USB-A to USB-C 100W 1.2m Cluster Black (E0428900)</model>
+      <brand>Baseus</brand>
+      <availabilities>
+        <availability available="no" storeId="PP10"/>
+        <availability available="no" storeId="PP7"/>
+      </availabilities>
+      <price>3990</price>
+    </offer>
+    <offer sku="BS97167">
+      <model>Интерфейсный кабель Baseus Tungsten Gold Air USB-C to USB-C 100W 1.2m Cluster Black (E0430200)</model>
+      <brand>Baseus</brand>
+      <availabilities>
+        <availability available="no" storeId="PP10"/>
+        <availability available="no" storeId="PP7"/>
+      </availabilities>
+      <price>3990</price>
+    </offer>
+    <offer sku="BS97162">
+      <model>Интерфейсный кабель Baseus Tungsten Gold Air USB-C to iP 30W 2m Cluster Black (E0429201)</model>
+      <brand>Baseus</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP10" stockCount="90"/>
+        <availability available="no" storeId="PP7"/>
+      </availabilities>
+      <price>4990</price>
+    </offer>
+    <offer sku="BS97168">
+      <model>Интерфейсный кабель Baseus Tungsten Gold Air USB-C to USB-C 100W 2m Cluster Black (E0430201)</model>
+      <brand>Baseus</brand>
+      <availabilities>
+        <availability available="no" storeId="PP10"/>
+        <availability available="no" storeId="PP7"/>
+      </availabilities>
+      <price>4990</price>
+    </offer>
+    <offer sku="BS97170">
+      <model>Интерфейсный кабель Baseus Tungsten Gold Air USB-A to USB-C 100W 2m Cluster Black (E0428901)</model>
+      <brand>Baseus</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP10" stockCount="90"/>
+        <availability available="no" storeId="PP7"/>
+      </availabilities>
+      <price>4990</price>
+    </offer>
+    <offer sku="BS97150">
+      <model>Интерфейсный кабель Baseus FrostCore USB-C to USB-C 100W 1.2m Moon White E0429800</model>
+      <brand>Baseus</brand>
+      <availabilities>
+        <availability available="no" storeId="PP10"/>
+        <availability available="no" storeId="PP7"/>
+      </availabilities>
+      <price>5990</price>
+    </offer>
+    <offer sku="BS97151">
+      <model>Интерфейсный кабель Baseus FrostCore USB-C to USB-C 100W 1.2m Cluster Black E0429801</model>
+      <brand>Baseus</brand>
+      <availabilities>
+        <availability available="no" storeId="PP10"/>
+        <availability available="no" storeId="PP7"/>
+      </availabilities>
+      <price>5990</price>
+    </offer>
+    <offer sku="BS97160">
+      <model>Интерфейсный кабель Baseus FrostCore USB-C to USB-C 60W 2m Moon White (E0430103)</model>
+      <brand>Baseus</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP10" stockCount="90"/>
+        <availability available="no" storeId="PP7"/>
+      </availabilities>
+      <price>6990</price>
+    </offer>
+    <offer sku="BS97161">
+      <model>Интерфейсный кабель Baseus FrostCore USB-C to USB-C 60W 2m Cluster Black (E0430104)</model>
+      <brand>Baseus</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP10" stockCount="90"/>
+        <availability available="no" storeId="PP7"/>
+      </availabilities>
+      <price>6990</price>
+    </offer>
+    <offer sku="BS97366">
+      <model>Автомобильный держатель Baseus Metal Age Go Gravity Air Vent Cosmic Black (C40478701123-00)</model>
+      <brand>Baseus</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP10" stockCount="40"/>
+        <availability available="no" storeId="PP7"/>
+      </availabilities>
+      <price>3990</price>
+    </offer>
+    <offer sku="BS97283">
+      <model>Адаптер питания Baseus EnerFill FN22 1C 20W EU Cosmic Black с кабелем USB-C to USB-C 60W 1m Black</model>
+      <brand>Baseus</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP10" stockCount="90"/>
+        <availability available="no" storeId="PP7"/>
+      </availabilities>
+      <price>5990</price>
+    </offer>
+    <offer sku="BS97285">
+      <model>Адаптер питания Baseus EnerFill FN22 1C 20W EU Moon White с кабелем USB-C to USB-C 60W 1m White</model>
+      <brand>Baseus</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP10" stockCount="90"/>
+        <availability available="no" storeId="PP7"/>
+      </availabilities>
+      <price>5990</price>
+    </offer>
+    <offer sku="BS97372">
+      <model>Адаптер питания Baseus EnerFill FN22 1C 30W EU Moon White с кабелем USB-C to USB-C 60W 1m White</model>
+      <brand>Baseus</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP10" stockCount="90"/>
+        <availability available="no" storeId="PP7"/>
+      </availabilities>
+      <price>6990</price>
+    </offer>
+    <offer sku="BS97286">
+      <model>Адаптер питания Baseus EnerFill FN22 1C 30W EU Cosmic Black с кабелем USB-C to USB-C 60W 1m Black</model>
+      <brand>Baseus</brand>
+      <availabilities>
+        <availability available="no" storeId="PP10"/>
+        <availability available="no" storeId="PP7"/>
+      </availabilities>
+      <price>6990</price>
+    </offer>
+    <offer sku="BS97172">
+      <model>Интерфейсный кабель Baseus High Definition HDMI to HDMI 8K 3m Black (CAKGQ-L01)</model>
+      <brand>Baseus</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP10" stockCount="20"/>
+        <availability available="no" storeId="PP7"/>
+      </availabilities>
+      <price>9990</price>
+    </offer>
+    <offer sku="BS97360">
+      <model>Беспроводное зарядное устройство Baseus Simple Mini3 Magnetic 15W Silver (CCJJ040012)</model>
+      <brand>Baseus</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP10" stockCount="80"/>
+        <availability available="no" storeId="PP7"/>
+      </availabilities>
+      <price>8990</price>
+    </offer>
+    <offer sku="BS97295">
+      <model>Адаптер питания Baseus EnerFill FN22 1C 45W EU Moon White с кабелем USB-C to USB-C 100W 1m White</model>
+      <brand>Baseus</brand>
+      <availabilities>
+        <availability available="no" storeId="PP10"/>
+        <availability available="no" storeId="PP7"/>
+      </availabilities>
+      <price>9990</price>
+    </offer>
+    <offer sku="BS97363">
+      <model>Беспроводное зарядное устройство для автомобиля Baseus CW01 Magnetic 15W Cluster Black (C401410011)</model>
+      <brand>Baseus</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP10" stockCount="50"/>
+        <availability available="no" storeId="PP7"/>
+      </availabilities>
+      <price>11990</price>
+    </offer>
+    <offer sku="BS97307">
+      <model>Адаптер питания Baseus EnerFill FH22 1C 100W EU Cosmic Black с кабелем USB-C to USB-C 100W 1m Black</model>
+      <brand>Baseus</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP10" stockCount="30"/>
+        <availability available="no" storeId="PP7"/>
+      </availabilities>
+      <price>14990</price>
+    </offer>
+    <offer sku="BS97305">
+      <model>Адаптер питания Baseus EnerFill FE22 2C+U 70W EU Cosmic Black с кабелем USB-C to USB-C 100W 1m Black</model>
+      <brand>Baseus</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP10" stockCount="50"/>
+        <availability available="no" storeId="PP7"/>
+      </availabilities>
+      <price>16990</price>
+    </offer>
+    <offer sku="BS97306">
+      <model>Адаптер питания Baseus EnerFill FE22 2C+U 70W EU Moon White с кабелем USB-C to USB-C 100W 1m White</model>
+      <brand>Baseus</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP10" stockCount="50"/>
+        <availability available="no" storeId="PP7"/>
+      </availabilities>
+      <price>16990</price>
+    </offer>
+    <offer sku="BS85325">
+      <model>Портативный внешний аккумулятор Baseus EnerFill FT11 Magnetic 10000mAh 27W Black (P1008210G123-00)</model>
+      <brand>Baseus</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP10" stockCount="5"/>
+        <availability available="no" storeId="PP7"/>
+      </availabilities>
+      <price>19990</price>
+    </offer>
+    <offer sku="BS89293">
+      <model>Адаптер питания Baseus EnerFill FH11 GaN Fast Charger 3C+U 140W EU Cosmic Black</model>
+      <brand>Baseus</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP10" stockCount="50"/>
+        <availability available="no" storeId="PP7"/>
+      </availabilities>
+      <price>26990</price>
+    </offer>
+    <offer sku="BS85320">
+      <model>Портативный внешний аккумулятор Baseus Nomos Qi2 10000mAh 45W Black (P10078800123-01)</model>
+      <brand>Baseus</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP10" stockCount="2"/>
+        <availability available="no" storeId="PP7"/>
+      </availabilities>
+      <price>23990</price>
+    </offer>
+    <offer sku="BS97278">
+      <model>Наушники Baseus Bowie MC2 S Open-Ear Midnight Black (A0102A0H)</model>
+      <brand>Baseus</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP10" stockCount="90"/>
+        <availability available="no" storeId="PP7"/>
+      </availabilities>
+      <price>28990</price>
+    </offer>
+    <offer sku="BS97279">
+      <model>Наушники Baseus Bowie MC2 S Open-Ear Cool Blue (A0102A0K)</model>
+      <brand>Baseus</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP10" stockCount="90"/>
+        <availability available="no" storeId="PP7"/>
+      </availabilities>
+      <price>28990</price>
+    </offer>
+    <offer sku="BS97358">
+      <model>Беспроводное зарядное устройство Baseus PicoGo AF21 3-in-1 Qi2.2 35W Cosmic Black (E0205402)</model>
+      <brand>Baseus</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP10" stockCount="32"/>
+        <availability available="no" storeId="PP7"/>
+      </availabilities>
+      <price>29990</price>
+    </offer>
+    <offer sku="BS97314">
+      <model>Портативный внешний аккумулятор Baseus EnerFill FC41 25000mAh 145W с 2 кабелями USB-C Cosmic Black</model>
+      <brand>Baseus</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP10" stockCount="50"/>
+        <availability available="no" storeId="PP7"/>
+      </availabilities>
+      <price>33990</price>
+    </offer>
+    <offer sku="BS97316">
+      <model>Портативный внешний аккумулятор Baseus EnerGeek GR11 20000mAh 145W с выдвижным кабелем Space Grey</model>
+      <brand>Baseus</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP10" stockCount="50"/>
+        <availability available="no" storeId="PP7"/>
+      </availabilities>
+      <price>32990</price>
+    </offer>
+    <offer sku="BS97317">
+      <model>Портативный внешний аккумулятор Baseus EnerGeek GR11 25000mAh 200W с выдвижным кабелем Space Grey</model>
+      <brand>Baseus</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP10" stockCount="50"/>
+        <availability available="no" storeId="PP7"/>
+      </availabilities>
+      <price>37990</price>
+    </offer>
+    <offer sku="BS97311">
+      <model>Портативный внешний аккумулятор Baseus PicoGo AR11 20000mAh 100W с выдвижным кабелем Cosmic Black</model>
+      <brand>Baseus</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP10" stockCount="18"/>
+        <availability available="no" storeId="PP7"/>
+      </availabilities>
+      <price>43990</price>
+    </offer>
+    <offer sku="BS97313">
+      <model>Портативный внешний аккумулятор Baseus PicoGo AR11 20000mAh 100W с выдвижным кабелем Frost Silver</model>
+      <brand>Baseus</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP10" stockCount="18"/>
+        <availability available="no" storeId="PP7"/>
+      </availabilities>
+      <price>43990</price>
+    </offer>
+    <offer sku="BS97318">
+      <model>Док-станция Baseus Spacemate RD1 Mini 10-in-1 USB-C Cosmic Black (B0114801)</model>
+      <brand>Baseus</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP10" stockCount="18"/>
+        <availability available="no" storeId="PP7"/>
+      </availabilities>
+      <price>74990</price>
     </offer>
   </offers>
 </kaspi_catalog>
