@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<kaspi_catalog date="2026-12-15 12:01" xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="kaspiShopping http://kaspi.kz/kaspishopping.xsd">
+<kaspi_catalog date="2026-12-15 12:31" xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="kaspiShopping http://kaspi.kz/kaspishopping.xsd">
   <company>BSKZ</company>
   <merchantid>30482122</merchantid>
   <offers>
@@ -412,7 +412,7 @@
       <model>Портативный внешний аккумулятор Baseus Star-Lord 20000mAh 22.5W White (PPXJ080002)</model>
       <brand>Baseus</brand>
       <availabilities>
-        <availability available="yes" storeId="PP10" stockCount="7"/>
+        <availability available="yes" storeId="PP10" stockCount="5"/>
         <availability available="no" storeId="PP7"/>
       </availabilities>
       <price>16990</price>
@@ -754,7 +754,7 @@
       <model>Интерфейсный кабель Baseus Silky Type-C to Type-C 100W 2m Black (P10377704113-01)</model>
       <brand>Baseus</brand>
       <availabilities>
-        <availability available="yes" storeId="PP10" stockCount="159"/>
+        <availability available="yes" storeId="PP10" stockCount="158"/>
         <availability available="no" storeId="PP7"/>
       </availabilities>
       <price>3990</price>
