@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<kaspi_catalog date="2026-12-23 10:31" xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="kaspiShopping http://kaspi.kz/kaspishopping.xsd">
+<kaspi_catalog date="2026-12-23 11:02" xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="kaspiShopping http://kaspi.kz/kaspishopping.xsd">
   <company>BSKZ</company>
   <merchantid>30482122</merchantid>
   <offers>
@@ -28,7 +28,7 @@
         <availability available="yes" storeId="PP10" stockCount="50"/>
         <availability available="yes" storeId="PP7" stockCount="1"/>
       </availabilities>
-      <price>14990</price>
+      <price>13490</price>
     </offer>
     <offer sku="BS84233">
       <model>Портативный внешний аккумулятор Baseus EnerFill FC11 20000mAh 22.5W Beige (E0027S05)</model>
@@ -37,7 +37,7 @@
         <availability available="yes" storeId="PP10" stockCount="50"/>
         <availability available="yes" storeId="PP7" stockCount="1"/>
       </availabilities>
-      <price>19990</price>
+      <price>17990</price>
     </offer>
     <offer sku="BS84232">
       <model>Портативный внешний аккумулятор Baseus EnerFill FC11 20000mAh 22.5W Black (E0027S04)</model>
@@ -64,7 +64,7 @@
         <availability available="yes" storeId="PP10" stockCount="50"/>
         <availability available="no" storeId="PP7"/>
       </availabilities>
-      <price>19990</price>
+      <price>17990</price>
     </offer>
     <offer sku="BS85303">
       <model>Портативный внешний аккумулятор Baseus EnerFill FC21 Qpow 3 Ultra 10000mAh 45W Pink (E0027Q02)</model>
@@ -73,7 +73,7 @@
         <availability available="yes" storeId="PP10" stockCount="50"/>
         <availability available="yes" storeId="PP7" stockCount="1"/>
       </availabilities>
-      <price>19990</price>
+      <price>17990</price>
     </offer>
     <offer sku="BS84231">
       <model>Портативный внешний аккумулятор Baseus EnerFill FC21 Qpow 3 Ultra 10000mAh 45W Titanium (E0027Q01)</model>
@@ -82,7 +82,7 @@
         <availability available="yes" storeId="PP10" stockCount="50"/>
         <availability available="yes" storeId="PP7" stockCount="1"/>
       </availabilities>
-      <price>18990</price>
+      <price>17090</price>
     </offer>
     <offer sku="BS84236">
       <model>Портативный внешний аккумулятор Baseus EnerFill FC31 10000mAh 22.5W Black(P10082106123-00)</model>
@@ -118,7 +118,7 @@
         <availability available="yes" storeId="PP10" stockCount="50"/>
         <availability available="no" storeId="PP7"/>
       </availabilities>
-      <price>18990</price>
+      <price>17090</price>
     </offer>
     <offer sku="BS95073">
       <model>Портативный внешний аккумулятор Baseus EnerFill FC31 QPow 3C 20000mAh 22.5W Dual Cable White</model>
@@ -145,7 +145,7 @@
         <availability available="yes" storeId="PP10" stockCount="50"/>
         <availability available="no" storeId="PP7"/>
       </availabilities>
-      <price>20990</price>
+      <price>18890</price>
     </offer>
     <offer sku="BS84284">
       <model>Портативный внешний аккумулятор Baseus EnerFill FC51 10000mAh 22.5W White (E0027601)</model>
@@ -208,7 +208,7 @@
         <availability available="yes" storeId="PP10" stockCount="51"/>
         <availability available="yes" storeId="PP7" stockCount="1"/>
       </availabilities>
-      <price>16990</price>
+      <price>15290</price>
     </offer>
     <offer sku="BS84291">
       <model>Портативный внешний аккумулятор Baseus EnerFill FM11 Ultra-Mini10000mAh 22.5W White (P1008210E213-00</model>
@@ -280,7 +280,7 @@
         <availability available="yes" storeId="PP10" stockCount="50"/>
         <availability available="yes" storeId="PP7" stockCount="1"/>
       </availabilities>
-      <price>13990</price>
+      <price>12590</price>
     </offer>
     <offer sku="BS84257">
       <model>Портативный внешний аккумулятор Baseus Lipow 20000mAh 22.5W White (P10079102213-00)</model>
@@ -325,7 +325,7 @@
         <availability available="yes" storeId="PP10" stockCount="50"/>
         <availability available="no" storeId="PP7"/>
       </availabilities>
-      <price>24990</price>
+      <price>22490</price>
     </offer>
     <offer sku="BS89304">
       <model>Портативный внешний аккумулятор Baseus PicoGo AM41 Slim Magnetic Power Bank 10000mAh 27W Space Grey</model>
@@ -334,7 +334,7 @@
         <availability available="yes" storeId="PP10" stockCount="50"/>
         <availability available="no" storeId="PP7"/>
       </availabilities>
-      <price>24990</price>
+      <price>22490</price>
     </offer>
     <offer sku="BS89299">
       <model>Портативный внешний аккумулятор Baseus PicoGo AM41 Slim Magnetic Power Bank 10000mAh 27W Titanium</model>
@@ -343,7 +343,7 @@
         <availability available="yes" storeId="PP10" stockCount="50"/>
         <availability available="no" storeId="PP7"/>
       </availabilities>
-      <price>24990</price>
+      <price>22490</price>
     </offer>
     <offer sku="BS84282">
       <model>Портативный внешний аккумулятор Baseus PicoGo AM41 Ultra-Slim 10000mAh 27W Grey (E0027200)</model>
@@ -379,7 +379,7 @@
         <availability available="yes" storeId="PP10" stockCount="60"/>
         <availability available="yes" storeId="PP7" stockCount="2"/>
       </availabilities>
-      <price>19990</price>
+      <price>17990</price>
     </offer>
     <offer sku="BS95070">
       <model>Портативный внешний аккумулятор Baseus PicoGo AM52 Qi2.2 10000mAh 45W Built-in Cable Dark Cherry</model>
@@ -424,7 +424,7 @@
         <availability available="yes" storeId="PP10" stockCount="50"/>
         <availability available="yes" storeId="PP7" stockCount="2"/>
       </availabilities>
-      <price>25990</price>
+      <price>23390</price>
     </offer>
     <offer sku="BS84241">
       <model>Адаптер питания Baseus EnerFill FE11 2C+U 100W Black (P10182102123-00)</model>
@@ -451,7 +451,7 @@
         <availability available="yes" storeId="PP10" stockCount="50"/>
         <availability available="yes" storeId="PP7" stockCount="1"/>
       </availabilities>
-      <price>16990</price>
+      <price>15290</price>
     </offer>
     <offer sku="BS95942">
       <model>Адаптер питания Baseus EnerFill FE22 Fast Charger 2C+U 100W EU Moon White</model>
@@ -460,7 +460,7 @@
         <availability available="yes" storeId="PP10" stockCount="50"/>
         <availability available="no" storeId="PP7"/>
       </availabilities>
-      <price>16990</price>
+      <price>15290</price>
     </offer>
     <offer sku="BS95064">
       <model>Адаптер питания Baseus EnerFill FE22 Fast Charger 2C+U 70W EU Cosmic Black</model>
@@ -532,7 +532,7 @@
         <availability available="yes" storeId="PP10" stockCount="110"/>
         <availability available="yes" storeId="PP7" stockCount="2"/>
       </availabilities>
-      <price>8990</price>
+      <price>8090</price>
     </offer>
     <offer sku="BS88569">
       <model>Адаптер питания Baseus FN22 1C 45W EU Nebula Purple (E0123303)</model>
@@ -613,7 +613,7 @@
         <availability available="yes" storeId="PP10" stockCount="140"/>
         <availability available="no" storeId="PP7"/>
       </availabilities>
-      <price>7990</price>
+      <price>7190</price>
     </offer>
     <offer sku="BS84267">
       <model>Адаптер питания Baseus Palm C+U 30W White (P1011160A213-00)</model>
@@ -856,7 +856,7 @@
         <availability available="yes" storeId="PP10" stockCount="90"/>
         <availability available="yes" storeId="PP7" stockCount="1"/>
       </availabilities>
-      <price>13990</price>
+      <price>12590</price>
     </offer>
     <offer sku="BS85305">
       <model>Наушники Baseus Bass BH1 Lite Cosmic Black (A0203C00)</model>
@@ -874,7 +874,7 @@
         <availability available="yes" storeId="PP10" stockCount="50"/>
         <availability available="yes" storeId="PP7" stockCount="1"/>
       </availabilities>
-      <price>14990</price>
+      <price>13490</price>
     </offer>
     <offer sku="BS84221">
       <model>Наушники Baseus Bass BH1 NC Black (A0203703)</model>
@@ -892,7 +892,7 @@
         <availability available="yes" storeId="PP10" stockCount="50"/>
         <availability available="no" storeId="PP7"/>
       </availabilities>
-      <price>16990</price>
+      <price>15290</price>
     </offer>
     <offer sku="BS89294">
       <model>Наушники Baseus Bass BP1 Pro In-Ear True Earbuds Cosmic Black</model>
@@ -910,7 +910,7 @@
         <availability available="yes" storeId="PP10" stockCount="77"/>
         <availability available="yes" storeId="PP7" stockCount="2"/>
       </availabilities>
-      <price>14990</price>
+      <price>13490</price>
     </offer>
     <offer sku="BS88556">
       <model>Наушники Baseus Bass BS2 Lite Earbuds Galaxy Blue (A0010A05)</model>
@@ -973,7 +973,7 @@
         <availability available="yes" storeId="PP10" stockCount="36"/>
         <availability available="yes" storeId="PP7" stockCount="2"/>
       </availabilities>
-      <price>19990</price>
+      <price>16190</price>
     </offer>
     <offer sku="BS84225">
       <model>Док-станция Baseus UnionJoy 17-Port Triple Grey (B00532304811-00)</model>
@@ -991,7 +991,7 @@
         <availability available="yes" storeId="PP10" stockCount="80"/>
         <availability available="no" storeId="PP7"/>
       </availabilities>
-      <price>9990</price>
+      <price>8990</price>
     </offer>
     <offer sku="BS84223">
       <model>Концентратор Baseus UltraJoy Series 4-Port Space Grey (B0005280B811-10)</model>
@@ -1009,7 +1009,7 @@
         <availability available="yes" storeId="PP10" stockCount="80"/>
         <availability available="no" storeId="PP7"/>
       </availabilities>
-      <price>12990</price>
+      <price>11690</price>
     </offer>
     <offer sku="BS84277">
       <model>Автомобильный компрессор Baseus Super Mini Black (CRCQ000001)</model>
