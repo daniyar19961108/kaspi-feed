@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<kaspi_catalog date="2026-12-23 14:01" xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="kaspiShopping http://kaspi.kz/kaspishopping.xsd">
+<kaspi_catalog date="2026-12-23 14:31" xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="kaspiShopping http://kaspi.kz/kaspishopping.xsd">
   <company>BSKZ</company>
   <merchantid>30482122</merchantid>
   <offers>
@@ -35,7 +35,7 @@
       <brand>Baseus</brand>
       <availabilities>
         <availability available="yes" storeId="PP10" stockCount="50"/>
-        <availability available="yes" storeId="PP7" stockCount="1"/>
+        <availability available="no" storeId="PP7"/>
       </availabilities>
       <price>17990</price>
     </offer>
@@ -52,7 +52,7 @@
       <model>Портативный внешний аккумулятор Baseus EnerFill FC21 Qpow 3 Ultra 10000mAh 45W Black (E0027Q00)</model>
       <brand>Baseus</brand>
       <availabilities>
-        <availability available="yes" storeId="PP10" stockCount="13"/>
+        <availability available="yes" storeId="PP10" stockCount="12"/>
         <availability available="no" storeId="PP7"/>
       </availabilities>
       <price>19990</price>
@@ -196,7 +196,7 @@
       <model>Портативный внешний аккумулятор Baseus EnerFill FM11 Ultra-Mini 10000mAh 22.5W Pink (E0026601)</model>
       <brand>Baseus</brand>
       <availabilities>
-        <availability available="yes" storeId="PP10" stockCount="49"/>
+        <availability available="yes" storeId="PP10" stockCount="48"/>
         <availability available="yes" storeId="PP7" stockCount="1"/>
       </availabilities>
       <price>16990</price>
@@ -223,7 +223,7 @@
       <model>Портативный внешний аккумулятор Baseus EnerFill FP11 10000mAh 15W Black (P1008210C123-00)</model>
       <brand>Baseus</brand>
       <availabilities>
-        <availability available="yes" storeId="PP10" stockCount="45"/>
+        <availability available="yes" storeId="PP10" stockCount="46"/>
         <availability available="yes" storeId="PP7" stockCount="1"/>
       </availabilities>
       <price>9990</price>
@@ -736,7 +736,7 @@
       <model>Интерфейсный кабель Baseus Silky Type-C to Type-C 100W 1m Black (P10377704113-00)</model>
       <brand>Baseus</brand>
       <availabilities>
-        <availability available="yes" storeId="PP10" stockCount="234"/>
+        <availability available="yes" storeId="PP10" stockCount="235"/>
         <availability available="no" storeId="PP7"/>
       </availabilities>
       <price>3990</price>
@@ -1348,7 +1348,7 @@
       <model>Портативный внешний аккумулятор Baseus EnerFill FT11 Magnetic 10000mAh 27W Black (P1008210G123-00)</model>
       <brand>Baseus</brand>
       <availabilities>
-        <availability available="yes" storeId="PP10" stockCount="5"/>
+        <availability available="yes" storeId="PP10" stockCount="4"/>
         <availability available="no" storeId="PP7"/>
       </availabilities>
       <price>19990</price>
