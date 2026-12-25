@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<kaspi_catalog date="2026-12-25 11:01" xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="kaspiShopping http://kaspi.kz/kaspishopping.xsd">
+<kaspi_catalog date="2026-12-25 11:31" xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="kaspiShopping http://kaspi.kz/kaspishopping.xsd">
   <company>BSKZ</company>
   <merchantid>30482122</merchantid>
   <offers>
@@ -430,7 +430,7 @@
       <model>Адаптер питания Baseus EnerFill FE11 2C+U 100W Black (P10182102123-00)</model>
       <brand>Baseus</brand>
       <availabilities>
-        <availability available="yes" storeId="PP10" stockCount="12"/>
+        <availability available="yes" storeId="PP10" stockCount="2"/>
         <availability available="yes" storeId="PP7" stockCount="2"/>
       </availabilities>
       <price>19990</price>
@@ -448,7 +448,7 @@
       <model>Адаптер питания Baseus EnerFill FE22 Fast Charger 2C+U 100W EU Cosmic Black</model>
       <brand>Baseus</brand>
       <availabilities>
-        <availability available="yes" storeId="PP10" stockCount="50"/>
+        <availability available="yes" storeId="PP10" stockCount="49"/>
         <availability available="yes" storeId="PP7" stockCount="1"/>
       </availabilities>
       <price>15290</price>
@@ -907,7 +907,7 @@
       <model>Наушники Baseus Bass BP1 Pro In-Ear True Earbuds Galaxy Blue</model>
       <brand>Baseus</brand>
       <availabilities>
-        <availability available="yes" storeId="PP10" stockCount="77"/>
+        <availability available="yes" storeId="PP10" stockCount="67"/>
         <availability available="yes" storeId="PP7" stockCount="2"/>
       </availabilities>
       <price>13490</price>
@@ -934,7 +934,7 @@
       <model>Наушники Baseus BP1 NC White (A0010705)</model>
       <brand>Baseus</brand>
       <availabilities>
-        <availability available="yes" storeId="PP10" stockCount="109"/>
+        <availability available="yes" storeId="PP10" stockCount="103"/>
         <availability available="yes" storeId="PP7" stockCount="1"/>
       </availabilities>
       <price>11990</price>
@@ -970,7 +970,7 @@
       <model>Док-станция Baseus UltraJoy Series 7-Port HUB Docking Station Space Grey</model>
       <brand>Baseus</brand>
       <availabilities>
-        <availability available="yes" storeId="PP10" stockCount="36"/>
+        <availability available="yes" storeId="PP10" stockCount="31"/>
         <availability available="yes" storeId="PP7" stockCount="2"/>
       </availabilities>
       <price>16190</price>
