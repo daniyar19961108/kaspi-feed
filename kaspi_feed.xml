@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<kaspi_catalog date="2026-12-28 19:06" xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="kaspiShopping http://kaspi.kz/kaspishopping.xsd">
+<kaspi_catalog date="2026-12-28 19:32" xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="kaspiShopping http://kaspi.kz/kaspishopping.xsd">
   <company>BSKZ</company>
   <merchantid>30482122</merchantid>
   <offers>
@@ -8,7 +8,7 @@
       <brand>Baseus</brand>
       <availabilities>
         <availability available="yes" storeId="PP10" stockCount="32"/>
-        <availability available="no" storeId="PP7"/>
+        <availability available="yes" storeId="PP7" stockCount="1"/>
       </availabilities>
       <price>31990</price>
     </offer>
@@ -26,7 +26,7 @@
       <brand>Baseus</brand>
       <availabilities>
         <availability available="yes" storeId="PP10" stockCount="50"/>
-        <availability available="no" storeId="PP7"/>
+        <availability available="yes" storeId="PP7" stockCount="1"/>
       </availabilities>
       <price>13490</price>
     </offer>
@@ -44,7 +44,7 @@
       <brand>Baseus</brand>
       <availabilities>
         <availability available="yes" storeId="PP10" stockCount="15"/>
-        <availability available="no" storeId="PP7"/>
+        <availability available="yes" storeId="PP7" stockCount="1"/>
       </availabilities>
       <price>19990</price>
     </offer>
@@ -71,7 +71,7 @@
       <brand>Baseus</brand>
       <availabilities>
         <availability available="yes" storeId="PP10" stockCount="50"/>
-        <availability available="no" storeId="PP7"/>
+        <availability available="yes" storeId="PP7" stockCount="1"/>
       </availabilities>
       <price>17990</price>
     </offer>
@@ -80,7 +80,7 @@
       <brand>Baseus</brand>
       <availabilities>
         <availability available="yes" storeId="PP10" stockCount="50"/>
-        <availability available="no" storeId="PP7"/>
+        <availability available="yes" storeId="PP7" stockCount="1"/>
       </availabilities>
       <price>17090</price>
     </offer>
@@ -89,7 +89,7 @@
       <brand>Baseus</brand>
       <availabilities>
         <availability available="no" storeId="PP10"/>
-        <availability available="no" storeId="PP7"/>
+        <availability available="yes" storeId="PP7" stockCount="2"/>
       </availabilities>
       <price>15990</price>
     </offer>
@@ -98,7 +98,7 @@
       <brand>Baseus</brand>
       <availabilities>
         <availability available="yes" storeId="PP10" stockCount="36"/>
-        <availability available="no" storeId="PP7"/>
+        <availability available="yes" storeId="PP7" stockCount="1"/>
       </availabilities>
       <price>15990</price>
     </offer>
@@ -107,7 +107,7 @@
       <brand>Baseus</brand>
       <availabilities>
         <availability available="yes" storeId="PP10" stockCount="50"/>
-        <availability available="no" storeId="PP7"/>
+        <availability available="yes" storeId="PP7" stockCount="1"/>
       </availabilities>
       <price>18990</price>
     </offer>
@@ -134,7 +134,7 @@
       <brand>Baseus</brand>
       <availabilities>
         <availability available="yes" storeId="PP10" stockCount="50"/>
-        <availability available="no" storeId="PP7"/>
+        <availability available="yes" storeId="PP7" stockCount="1"/>
       </availabilities>
       <price>20990</price>
     </offer>
@@ -161,7 +161,7 @@
       <brand>Baseus</brand>
       <availabilities>
         <availability available="yes" storeId="PP10" stockCount="50"/>
-        <availability available="no" storeId="PP7"/>
+        <availability available="yes" storeId="PP7" stockCount="1"/>
       </availabilities>
       <price>25990</price>
     </offer>
@@ -179,7 +179,7 @@
       <brand>Baseus</brand>
       <availabilities>
         <availability available="yes" storeId="PP10" stockCount="50"/>
-        <availability available="no" storeId="PP7"/>
+        <availability available="yes" storeId="PP7" stockCount="2"/>
       </availabilities>
       <price>17990</price>
     </offer>
@@ -197,7 +197,7 @@
       <brand>Baseus</brand>
       <availabilities>
         <availability available="yes" storeId="PP10" stockCount="42"/>
-        <availability available="no" storeId="PP7"/>
+        <availability available="yes" storeId="PP7" stockCount="1"/>
       </availabilities>
       <price>16990</price>
     </offer>
@@ -215,7 +215,7 @@
       <brand>Baseus</brand>
       <availabilities>
         <availability available="yes" storeId="PP10" stockCount="60"/>
-        <availability available="no" storeId="PP7"/>
+        <availability available="yes" storeId="PP7" stockCount="1"/>
       </availabilities>
       <price>16990</price>
     </offer>
@@ -224,7 +224,7 @@
       <brand>Baseus</brand>
       <availabilities>
         <availability available="yes" storeId="PP10" stockCount="45"/>
-        <availability available="no" storeId="PP7"/>
+        <availability available="yes" storeId="PP7" stockCount="1"/>
       </availabilities>
       <price>9990</price>
     </offer>
@@ -233,7 +233,7 @@
       <brand>Baseus</brand>
       <availabilities>
         <availability available="yes" storeId="PP10" stockCount="50"/>
-        <availability available="no" storeId="PP7"/>
+        <availability available="yes" storeId="PP7" stockCount="1"/>
       </availabilities>
       <price>9990</price>
     </offer>
@@ -269,7 +269,7 @@
       <brand>Baseus</brand>
       <availabilities>
         <availability available="yes" storeId="PP10" stockCount="35"/>
-        <availability available="no" storeId="PP7"/>
+        <availability available="yes" storeId="PP7" stockCount="1"/>
       </availabilities>
       <price>20990</price>
     </offer>
@@ -278,7 +278,7 @@
       <brand>Baseus</brand>
       <availabilities>
         <availability available="yes" storeId="PP10" stockCount="50"/>
-        <availability available="no" storeId="PP7"/>
+        <availability available="yes" storeId="PP7" stockCount="1"/>
       </availabilities>
       <price>12590</price>
     </offer>
@@ -296,7 +296,7 @@
       <brand>Baseus</brand>
       <availabilities>
         <availability available="yes" storeId="PP10" stockCount="36"/>
-        <availability available="no" storeId="PP7"/>
+        <availability available="yes" storeId="PP7" stockCount="1"/>
       </availabilities>
       <price>13990</price>
     </offer>
@@ -314,7 +314,7 @@
       <brand>Baseus</brand>
       <availabilities>
         <availability available="yes" storeId="PP10" stockCount="18"/>
-        <availability available="no" storeId="PP7"/>
+        <availability available="yes" storeId="PP7" stockCount="1"/>
       </availabilities>
       <price>29990</price>
     </offer>
@@ -350,7 +350,7 @@
       <brand>Baseus</brand>
       <availabilities>
         <availability available="yes" storeId="PP10" stockCount="50"/>
-        <availability available="no" storeId="PP7"/>
+        <availability available="yes" storeId="PP7" stockCount="3"/>
       </availabilities>
       <price>23490</price>
     </offer>
@@ -368,7 +368,7 @@
       <brand>Baseus</brand>
       <availabilities>
         <availability available="yes" storeId="PP10" stockCount="60"/>
-        <availability available="no" storeId="PP7"/>
+        <availability available="yes" storeId="PP7" stockCount="1"/>
       </availabilities>
       <price>19990</price>
     </offer>
@@ -377,7 +377,7 @@
       <brand>Baseus</brand>
       <availabilities>
         <availability available="yes" storeId="PP10" stockCount="60"/>
-        <availability available="no" storeId="PP7"/>
+        <availability available="yes" storeId="PP7" stockCount="2"/>
       </availabilities>
       <price>17990</price>
     </offer>
@@ -422,7 +422,7 @@
       <brand>Baseus</brand>
       <availabilities>
         <availability available="yes" storeId="PP10" stockCount="50"/>
-        <availability available="no" storeId="PP7"/>
+        <availability available="yes" storeId="PP7" stockCount="2"/>
       </availabilities>
       <price>23390</price>
     </offer>
@@ -431,7 +431,7 @@
       <brand>Baseus</brand>
       <availabilities>
         <availability available="yes" storeId="PP10" stockCount="2"/>
-        <availability available="no" storeId="PP7"/>
+        <availability available="yes" storeId="PP7" stockCount="1"/>
       </availabilities>
       <price>19990</price>
     </offer>
@@ -449,7 +449,7 @@
       <brand>Baseus</brand>
       <availabilities>
         <availability available="yes" storeId="PP10" stockCount="48"/>
-        <availability available="no" storeId="PP7"/>
+        <availability available="yes" storeId="PP7" stockCount="1"/>
       </availabilities>
       <price>15290</price>
     </offer>
@@ -467,7 +467,7 @@
       <brand>Baseus</brand>
       <availabilities>
         <availability available="yes" storeId="PP10" stockCount="5"/>
-        <availability available="no" storeId="PP7"/>
+        <availability available="yes" storeId="PP7" stockCount="2"/>
       </availabilities>
       <price>12490</price>
     </offer>
@@ -476,7 +476,7 @@
       <brand>Baseus</brand>
       <availabilities>
         <availability available="yes" storeId="PP10" stockCount="80"/>
-        <availability available="no" storeId="PP7"/>
+        <availability available="yes" storeId="PP7" stockCount="2"/>
       </availabilities>
       <price>12490</price>
     </offer>
@@ -485,7 +485,7 @@
       <brand>Baseus</brand>
       <availabilities>
         <availability available="yes" storeId="PP10" stockCount="16"/>
-        <availability available="no" storeId="PP7"/>
+        <availability available="yes" storeId="PP7" stockCount="1"/>
       </availabilities>
       <price>22990</price>
     </offer>
@@ -503,7 +503,7 @@
       <brand>Baseus</brand>
       <availabilities>
         <availability available="yes" storeId="PP10" stockCount="120"/>
-        <availability available="no" storeId="PP7"/>
+        <availability available="yes" storeId="PP7" stockCount="1"/>
       </availabilities>
       <price>5990</price>
     </offer>
@@ -530,7 +530,7 @@
       <brand>Baseus</brand>
       <availabilities>
         <availability available="yes" storeId="PP10" stockCount="110"/>
-        <availability available="no" storeId="PP7"/>
+        <availability available="yes" storeId="PP7" stockCount="2"/>
       </availabilities>
       <price>8090</price>
     </offer>
@@ -539,7 +539,7 @@
       <brand>Baseus</brand>
       <availabilities>
         <availability available="yes" storeId="PP10" stockCount="110"/>
-        <availability available="no" storeId="PP7"/>
+        <availability available="yes" storeId="PP7" stockCount="1"/>
       </availabilities>
       <price>8990</price>
     </offer>
@@ -566,7 +566,7 @@
       <brand>Baseus</brand>
       <availabilities>
         <availability available="yes" storeId="PP10" stockCount="88"/>
-        <availability available="no" storeId="PP7"/>
+        <availability available="yes" storeId="PP7" stockCount="1"/>
       </availabilities>
       <price>5990</price>
     </offer>
@@ -584,7 +584,7 @@
       <brand>Baseus</brand>
       <availabilities>
         <availability available="yes" storeId="PP10" stockCount="110"/>
-        <availability available="no" storeId="PP7"/>
+        <availability available="yes" storeId="PP7" stockCount="2"/>
       </availabilities>
       <price>7990</price>
     </offer>
@@ -620,7 +620,7 @@
       <brand>Baseus</brand>
       <availabilities>
         <availability available="yes" storeId="PP10" stockCount="89"/>
-        <availability available="no" storeId="PP7"/>
+        <availability available="yes" storeId="PP7" stockCount="2"/>
       </availabilities>
       <price>7990</price>
     </offer>
@@ -638,7 +638,7 @@
       <brand>Baseus</brand>
       <availabilities>
         <availability available="yes" storeId="PP10" stockCount="90"/>
-        <availability available="no" storeId="PP7"/>
+        <availability available="yes" storeId="PP7" stockCount="4"/>
       </availabilities>
       <price>9990</price>
     </offer>
@@ -647,7 +647,7 @@
       <brand>Baseus</brand>
       <availabilities>
         <availability available="yes" storeId="PP10" stockCount="90"/>
-        <availability available="no" storeId="PP7"/>
+        <availability available="yes" storeId="PP7" stockCount="1"/>
       </availabilities>
       <price>9990</price>
     </offer>
@@ -656,7 +656,7 @@
       <brand>Baseus</brand>
       <availabilities>
         <availability available="no" storeId="PP10"/>
-        <availability available="no" storeId="PP7"/>
+        <availability available="yes" storeId="PP7" stockCount="1"/>
       </availabilities>
       <price>3990</price>
     </offer>
@@ -665,7 +665,7 @@
       <brand>Baseus</brand>
       <availabilities>
         <availability available="yes" storeId="PP10" stockCount="60"/>
-        <availability available="no" storeId="PP7"/>
+        <availability available="yes" storeId="PP7" stockCount="1"/>
       </availabilities>
       <price>4990</price>
     </offer>
@@ -683,7 +683,7 @@
       <brand>Baseus</brand>
       <availabilities>
         <availability available="yes" storeId="PP10" stockCount="160"/>
-        <availability available="no" storeId="PP7"/>
+        <availability available="yes" storeId="PP7" stockCount="1"/>
       </availabilities>
       <price>6990</price>
     </offer>
@@ -728,7 +728,7 @@
       <brand>Baseus</brand>
       <availabilities>
         <availability available="yes" storeId="PP10" stockCount="160"/>
-        <availability available="no" storeId="PP7"/>
+        <availability available="yes" storeId="PP7" stockCount="2"/>
       </availabilities>
       <price>3990</price>
     </offer>
@@ -755,7 +755,7 @@
       <brand>Baseus</brand>
       <availabilities>
         <availability available="yes" storeId="PP10" stockCount="129"/>
-        <availability available="no" storeId="PP7"/>
+        <availability available="yes" storeId="PP7" stockCount="1"/>
       </availabilities>
       <price>3990</price>
     </offer>
@@ -782,7 +782,7 @@
       <brand>Baseus</brand>
       <availabilities>
         <availability available="yes" storeId="PP10" stockCount="80"/>
-        <availability available="no" storeId="PP7"/>
+        <availability available="yes" storeId="PP7" stockCount="1"/>
       </availabilities>
       <price>4990</price>
     </offer>
@@ -800,7 +800,7 @@
       <brand>Baseus</brand>
       <availabilities>
         <availability available="yes" storeId="PP10" stockCount="208"/>
-        <availability available="no" storeId="PP7"/>
+        <availability available="yes" storeId="PP7" stockCount="2"/>
       </availabilities>
       <price>3990</price>
     </offer>
@@ -809,7 +809,7 @@
       <brand>Baseus</brand>
       <availabilities>
         <availability available="yes" storeId="PP10" stockCount="125"/>
-        <availability available="no" storeId="PP7"/>
+        <availability available="yes" storeId="PP7" stockCount="8"/>
       </availabilities>
       <price>4990</price>
     </offer>
@@ -827,7 +827,7 @@
       <brand>Baseus</brand>
       <availabilities>
         <availability available="yes" storeId="PP10" stockCount="215"/>
-        <availability available="no" storeId="PP7"/>
+        <availability available="yes" storeId="PP7" stockCount="1"/>
       </availabilities>
       <price>3990</price>
     </offer>
@@ -854,7 +854,7 @@
       <brand>Baseus</brand>
       <availabilities>
         <availability available="yes" storeId="PP10" stockCount="90"/>
-        <availability available="no" storeId="PP7"/>
+        <availability available="yes" storeId="PP7" stockCount="1"/>
       </availabilities>
       <price>12590</price>
     </offer>
@@ -872,7 +872,7 @@
       <brand>Baseus</brand>
       <availabilities>
         <availability available="yes" storeId="PP10" stockCount="50"/>
-        <availability available="no" storeId="PP7"/>
+        <availability available="yes" storeId="PP7" stockCount="1"/>
       </availabilities>
       <price>13490</price>
     </offer>
@@ -881,7 +881,7 @@
       <brand>Baseus</brand>
       <availabilities>
         <availability available="no" storeId="PP10"/>
-        <availability available="no" storeId="PP7"/>
+        <availability available="yes" storeId="PP7" stockCount="3"/>
       </availabilities>
       <price>24990</price>
     </offer>
@@ -917,7 +917,7 @@
       <brand>Baseus</brand>
       <availabilities>
         <availability available="yes" storeId="PP10" stockCount="96"/>
-        <availability available="no" storeId="PP7"/>
+        <availability available="yes" storeId="PP7" stockCount="1"/>
       </availabilities>
       <price>7990</price>
     </offer>
@@ -935,7 +935,7 @@
       <brand>Baseus</brand>
       <availabilities>
         <availability available="yes" storeId="PP10" stockCount="102"/>
-        <availability available="no" storeId="PP7"/>
+        <availability available="yes" storeId="PP7" stockCount="1"/>
       </availabilities>
       <price>11990</price>
     </offer>
@@ -953,7 +953,7 @@
       <brand>Baseus</brand>
       <availabilities>
         <availability available="yes" storeId="PP10" stockCount="16"/>
-        <availability available="no" storeId="PP7"/>
+        <availability available="yes" storeId="PP7" stockCount="2"/>
       </availabilities>
       <price>52990</price>
     </offer>
@@ -971,7 +971,7 @@
       <brand>Baseus</brand>
       <availabilities>
         <availability available="yes" storeId="PP10" stockCount="31"/>
-        <availability available="no" storeId="PP7"/>
+        <availability available="yes" storeId="PP7" stockCount="2"/>
       </availabilities>
       <price>16190</price>
     </offer>
@@ -1016,7 +1016,7 @@
       <brand>Baseus</brand>
       <availabilities>
         <availability available="no" storeId="PP10"/>
-        <availability available="no" storeId="PP7"/>
+        <availability available="yes" storeId="PP7" stockCount="1"/>
       </availabilities>
       <price>14990</price>
     </offer>
@@ -1034,7 +1034,7 @@
       <brand>Baseus</brand>
       <availabilities>
         <availability available="yes" storeId="PP10" stockCount="50"/>
-        <availability available="no" storeId="PP7"/>
+        <availability available="yes" storeId="PP7" stockCount="1"/>
       </availabilities>
       <price>30990</price>
     </offer>
@@ -1070,7 +1070,7 @@
       <brand>Baseus</brand>
       <availabilities>
         <availability available="yes" storeId="PP10" stockCount="55"/>
-        <availability available="no" storeId="PP7"/>
+        <availability available="yes" storeId="PP7" stockCount="1"/>
       </availabilities>
       <price>3990</price>
     </offer>
@@ -1088,7 +1088,7 @@
       <brand>Baseus</brand>
       <availabilities>
         <availability available="no" storeId="PP10"/>
-        <availability available="no" storeId="PP7"/>
+        <availability available="yes" storeId="PP7" stockCount="6"/>
       </availabilities>
       <price>10</price>
     </offer>
@@ -1124,7 +1124,7 @@
       <brand>Baseus</brand>
       <availabilities>
         <availability available="no" storeId="PP10"/>
-        <availability available="no" storeId="PP7"/>
+        <availability available="yes" storeId="PP7" stockCount="13"/>
       </availabilities>
       <price>5990</price>
     </offer>
@@ -1133,7 +1133,7 @@
       <brand>Baseus</brand>
       <availabilities>
         <availability available="no" storeId="PP10"/>
-        <availability available="no" storeId="PP7"/>
+        <availability available="yes" storeId="PP7" stockCount="20"/>
       </availabilities>
       <price>8990</price>
     </offer>
@@ -1151,7 +1151,7 @@
       <brand>Baseus</brand>
       <availabilities>
         <availability available="no" storeId="PP10"/>
-        <availability available="no" storeId="PP7"/>
+        <availability available="yes" storeId="PP7" stockCount="7"/>
       </availabilities>
       <price>8990</price>
     </offer>
@@ -1178,7 +1178,7 @@
       <brand>Baseus</brand>
       <availabilities>
         <availability available="no" storeId="PP10"/>
-        <availability available="no" storeId="PP7"/>
+        <availability available="yes" storeId="PP7" stockCount="7"/>
       </availabilities>
       <price>4990</price>
     </offer>
@@ -1295,7 +1295,7 @@
       <brand>Baseus</brand>
       <availabilities>
         <availability available="no" storeId="PP10"/>
-        <availability available="no" storeId="PP7"/>
+        <availability available="yes" storeId="PP7" stockCount="10"/>
       </availabilities>
       <price>8990</price>
     </offer>
@@ -1313,7 +1313,7 @@
       <brand>Baseus</brand>
       <availabilities>
         <availability available="yes" storeId="PP10" stockCount="50"/>
-        <availability available="no" storeId="PP7"/>
+        <availability available="yes" storeId="PP7" stockCount="10"/>
       </availabilities>
       <price>11990</price>
     </offer>
@@ -1322,7 +1322,7 @@
       <brand>Baseus</brand>
       <availabilities>
         <availability available="yes" storeId="PP10" stockCount="58"/>
-        <availability available="no" storeId="PP7"/>
+        <availability available="yes" storeId="PP7" stockCount="7"/>
       </availabilities>
       <price>14990</price>
     </offer>
@@ -1331,7 +1331,7 @@
       <brand>Baseus</brand>
       <availabilities>
         <availability available="yes" storeId="PP10" stockCount="56"/>
-        <availability available="no" storeId="PP7"/>
+        <availability available="yes" storeId="PP7" stockCount="11"/>
       </availabilities>
       <price>16990</price>
     </offer>
@@ -1394,7 +1394,7 @@
       <brand>Baseus</brand>
       <availabilities>
         <availability available="yes" storeId="PP10" stockCount="32"/>
-        <availability available="no" storeId="PP7"/>
+        <availability available="yes" storeId="PP7" stockCount="3"/>
       </availabilities>
       <price>29990</price>
     </offer>
@@ -1421,7 +1421,7 @@
       <brand>Baseus</brand>
       <availabilities>
         <availability available="no" storeId="PP10"/>
-        <availability available="no" storeId="PP7"/>
+        <availability available="yes" storeId="PP7" stockCount="4"/>
       </availabilities>
       <price>37990</price>
     </offer>
@@ -1430,7 +1430,7 @@
       <brand>Baseus</brand>
       <availabilities>
         <availability available="yes" storeId="PP10" stockCount="36"/>
-        <availability available="no" storeId="PP7"/>
+        <availability available="yes" storeId="PP7" stockCount="3"/>
       </availabilities>
       <price>34990</price>
     </offer>
@@ -1439,7 +1439,7 @@
       <brand>Baseus</brand>
       <availabilities>
         <availability available="no" storeId="PP10"/>
-        <availability available="no" storeId="PP7"/>
+        <availability available="yes" storeId="PP7" stockCount="1"/>
       </availabilities>
       <price>34990</price>
     </offer>
@@ -1448,7 +1448,7 @@
       <brand>Baseus</brand>
       <availabilities>
         <availability available="no" storeId="PP10"/>
-        <availability available="no" storeId="PP7"/>
+        <availability available="yes" storeId="PP7" stockCount="1"/>
       </availabilities>
       <price>74990</price>
     </offer>
